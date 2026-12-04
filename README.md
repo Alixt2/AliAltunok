@@ -21,7 +21,7 @@ I am a 3rd-year **Computer Engineering** student passionate about designing scal
   - An **AI-powered mobile application** integrating machine learning workflows
   - Interactive 3D game development projects using **Unity**
 - 🧠 **Core Interests:** Backend Architecture, Artificial Intelligence & LLMs, Game Development, and Systems Programming.
-- 📫 **How to reach me:** Feel free to connect via **[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)** or send an email to **YOUR-EMAIL@example.com**.
+- 📫 **How to reach me:** Feel free to connect via **[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-AliAltunok/)** or send an email to **aaltunok75@gmail.com**.
 
 ---
 
